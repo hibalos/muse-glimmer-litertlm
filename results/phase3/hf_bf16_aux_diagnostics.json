@@ -1,0 +1,89 @@
+{
+  "max_nonspace_char_run_overall": 4,
+  "per_prompt": [
+    {
+      "id": "gen_jp_01",
+      "max_nonspace_char_run": 3
+    },
+    {
+      "id": "gen_jp_02",
+      "max_nonspace_char_run": 4
+    },
+    {
+      "id": "gen_jp_03",
+      "max_nonspace_char_run": 3
+    },
+    {
+      "id": "gen_jp_04",
+      "max_nonspace_char_run": 3
+    },
+    {
+      "id": "gen_jp_05",
+      "max_nonspace_char_run": 3
+    },
+    {
+      "id": "gen_jp_06",
+      "max_nonspace_char_run": 4
+    },
+    {
+      "id": "gen_en_01",
+      "max_nonspace_char_run": 3
+    },
+    {
+      "id": "gen_en_02",
+      "max_nonspace_char_run": 3
+    },
+    {
+      "id": "gen_en_03",
+      "max_nonspace_char_run": 2
+    },
+    {
+      "id": "gen_en_04",
+      "max_nonspace_char_run": 3
+    },
+    {
+      "id": "gen_en_05",
+      "max_nonspace_char_run": 3
+    },
+    {
+      "id": "gen_en_06",
+      "max_nonspace_char_run": 3
+    },
+    {
+      "id": "gen_code_01",
+      "max_nonspace_char_run": 3
+    },
+    {
+      "id": "gen_code_02",
+      "max_nonspace_char_run": 3
+    },
+    {
+      "id": "gen_code_03",
+      "max_nonspace_char_run": 3
+    },
+    {
+      "id": "gen_code_04",
+      "max_nonspace_char_run": 3
+    },
+    {
+      "id": "gen_code_05",
+      "max_nonspace_char_run": 3
+    },
+    {
+      "id": "gen_code_06",
+      "max_nonspace_char_run": 3
+    },
+    {
+      "id": "gen_math_01",
+      "max_nonspace_char_run": 2
+    },
+    {
+      "id": "gen_math_02",
+      "max_nonspace_char_run": 2
+    },
+    {
+      "id": "gen_math_03",
+      "max_nonspace_char_run": 2
+    }
+  ]
+}

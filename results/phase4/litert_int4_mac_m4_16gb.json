@@ -1,0 +1,30 @@
+{
+  "hardware_label": "Apple Silicon Mac (Apple M4, 16 GB Unified Memory)",
+  "os": "macOS 26.5 (arm64)",
+  "litert_lm_version": "litert-lm, version 0.22.0.dev20261219",
+  "model_size_bytes": 15696494592,
+  "tests": {
+    "gpu": {
+      "cmd": "litert-lm benchmark model.litertlm --backend gpu -p 128 -d 16 --runs 1 --max-num-tokens 512 --cache no",
+      "returncode": -9,
+      "elapsed_sec": 52.56,
+      "aborted_reason": "Aborted safely: swap delta exceeded 8 GiB (8346 MiB) at 52.1s",
+      "peak_rss_gib": 3.602,
+      "swap_start_mib": 144.7,
+      "swap_peak_mib": 8490.4,
+      "swap_delta_gib": 8.15,
+      "output_tail": "Benchmarking model: model_30b_int4_c8192.litertlm (<LOCAL_PATH>/model_30b_int4_c8192.litertlm)\nBackend                    : gpu\nNumber of tokens in prefill: 128\nNumber of tokens in decode : 16\nMax number of tokens       : 512\nCache                      : no\nSpeculative decoding       : auto\nRunning warmup..\n"
+    },
+    "cpu": {
+      "cmd": "litert-lm benchmark model.litertlm --backend cpu -p 128 -d 16 --runs 1 --max-num-tokens 512 --cache no",
+      "returncode": -9,
+      "elapsed_sec": 120.13,
+      "aborted_reason": "Aborted safely: timeout 120s (peak_rss=576 MiB, swap_delta=-4914 MiB)",
+      "peak_rss_gib": 0.563,
+      "swap_start_mib": 8151.1,
+      "swap_peak_mib": 8151.1,
+      "swap_delta_gib": 0.0,
+      "output_tail": "orflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: "
+    }
+  }
+}

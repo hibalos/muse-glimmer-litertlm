@@ -153,8 +153,10 @@ activemq-data/
 .env
 .envrc
 .venv
+.venv_*/
 env/
 venv/
+.DS_Store
 ENV/
 env.bak/
 venv.bak/
@@ -221,3 +223,31 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Model weights, binaries, caches, and private runtime outputs
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.tflite
+*.litertlm
+*.task
+*.onnx
+*.engine
+*.trt
+litert_nvidia_tensorrt_aot_cache/
+litert_nvidia_dispatch_runtime_cache/
+work/
+out/
+outputs/
+models/
+gguf/
+tmp/
+.tmp/
+*.local.*
+*secret*
+*credential*
+*.pem
+*.key

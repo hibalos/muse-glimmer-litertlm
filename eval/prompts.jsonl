@@ -1,0 +1,45 @@
+{"id": "logits_jp_01", "suite": "logits", "lang": "ja", "prompt": "日本の首都はどこですか？一文で答えてください。"}
+{"id": "logits_jp_02", "suite": "logits", "lang": "ja", "prompt": "光合成の仕組みを小学生にも分かるように3行で説明してください。"}
+{"id": "logits_jp_03", "suite": "logits", "lang": "ja", "prompt": "TCPとUDPの違いを、通信の信頼性と用途の観点から簡潔に比較してください。"}
+{"id": "logits_jp_04", "suite": "logits", "lang": "ja", "prompt": "次の文章を自然な敬語に書き換えてください：「明日、会議の資料を送るから確認しといて。」"}
+{"id": "logits_jp_05", "suite": "logits", "lang": "ja", "prompt": "なぜ空は昼間に青く、夕方に赤く見えるのですか？レイリー散乱に触れて説明してください。"}
+{"id": "logits_jp_06", "suite": "logits", "lang": "ja", "prompt": "データベースの正規化（第1〜第3正規形）の目的とメリット・デメリットを要約してください。"}
+{"id": "logits_jp_07", "suite": "logits", "lang": "ja", "prompt": "円安が日本の輸出企業と輸入企業にそれぞれどのような影響を与えるか、具体例を挙げて説明してください。"}
+{"id": "logits_jp_08", "suite": "logits", "lang": "ja", "prompt": "以下の仕様でREST APIのエンドポイント設計を提案してください：タスク管理アプリで、プロジェクトごとにタスクを作成・一覧取得・完了更新・削除できること。ページネーションとエラー時のHTTPステータスコード方針も含めること。"}
+{"id": "logits_en_01", "suite": "logits", "lang": "en", "prompt": "What is the capital of France? Answer in one sentence."}
+{"id": "logits_en_02", "suite": "logits", "lang": "en", "prompt": "Explain the difference between a process and a thread in operating systems."}
+{"id": "logits_en_03", "suite": "logits", "lang": "en", "prompt": "Summarize the key causes of the 2008 global financial crisis in four bullet points."}
+{"id": "logits_en_04", "suite": "logits", "lang": "en", "prompt": "Why does ice float on liquid water, and why is this property important for aquatic life?"}
+{"id": "logits_en_05", "suite": "logits", "lang": "en", "prompt": "Compare symmetric and asymmetric encryption, giving one practical use case for each."}
+{"id": "logits_en_06", "suite": "logits", "lang": "en", "prompt": "Write a concise explanation of how garbage collection works in modern managed runtimes."}
+{"id": "logits_en_07", "suite": "logits", "lang": "en", "prompt": "What is the CAP theorem in distributed systems? Illustrate the trade-off between consistency and availability during a network partition."}
+{"id": "logits_en_08", "suite": "logits", "lang": "en", "prompt": "You are reviewing a pull request that replaces an O(n^2) nested loop with a hash map lookup, reducing worst-case time complexity to O(n) while increasing memory usage. Draft a short, constructive review comment noting edge cases to test such as duplicate keys, empty inputs, and hash collisions."}
+{"id": "logits_code_01", "suite": "logits", "lang": "code", "prompt": "Write a Python function `is_palindrome(s: str) -> bool` that ignores case and non-alphanumeric characters."}
+{"id": "logits_code_02", "suite": "logits", "lang": "code", "prompt": "Write a Python function `merge_intervals(intervals: list[list[int]]) -> list[list[int]]` that merges overlapping intervals."}
+{"id": "logits_code_03", "suite": "logits", "lang": "code", "prompt": "Implement a binary search function in Python that returns the leftmost insertion index for a target in a sorted list."}
+{"id": "logits_code_04", "suite": "logits", "lang": "code", "prompt": "Write an SQL query to find the top 3 departments by average employee salary from tables `employees(id, name, dept_id, salary)` and `departments(id, name)`."}
+{"id": "logits_code_05", "suite": "logits", "lang": "code", "prompt": "Explain why mutable default arguments in Python (e.g., `def f(x=[]):`) can cause bugs, and show the idiomatic fix."}
+{"id": "logits_code_06", "suite": "logits", "lang": "code", "prompt": "Write a Rust function that counts word frequencies in a string slice and returns a `HashMap<&str, usize>`."}
+{"id": "logits_code_07", "suite": "logits", "lang": "code", "prompt": "Given a Python async generator that fetches paginated JSON from an HTTP API, write a helper that retries transient 429/503 errors with exponential backoff and jitter."}
+{"id": "logits_code_08", "suite": "logits", "lang": "code", "prompt": "Debug the following Python snippet and explain the bug:\n```python\ndef running_avg(nums):\n    total = 0\n    out = []\n    for i, x in enumerate(nums):\n        total += x\n        out.append(total / i)\n    return out\n```"}
+{"id": "gen_jp_01", "suite": "gen", "category": "ja", "prompt": "日本の四季の特徴を、それぞれの季節の代表的な食べ物や行事とあわせて簡潔に紹介してください。"}
+{"id": "gen_jp_02", "suite": "gen", "category": "ja", "prompt": "機械学習における「過学習（オーバーフィッティング）」とは何か、またそれを防ぐ代表的な手法を3つ説明してください。"}
+{"id": "gen_jp_03", "suite": "gen", "category": "ja", "prompt": "初めてGitを使う人向けに、add・commit・pushの役割の違いを身近な例えで説明してください。"}
+{"id": "gen_jp_04", "suite": "gen", "category": "ja", "prompt": "リモートワークのメリットと課題を2つずつ挙げ、課題を軽減するための具体的な工夫を提案してください。"}
+{"id": "gen_jp_05", "suite": "gen", "category": "ja", "prompt": "量子コンピュータと従来のコンピュータの基本的な違いを、専門用語をかみ砕いて説明してください。"}
+{"id": "gen_jp_06", "suite": "gen", "category": "ja", "prompt": "取引先への納品が2日遅れることになった場合のお詫びメールの文面を、簡潔かつ誠実に作成してください。"}
+{"id": "gen_en_01", "suite": "gen", "category": "en", "prompt": "Explain how HTTPS establishes a secure connection using TLS in plain English."}
+{"id": "gen_en_02", "suite": "gen", "category": "en", "prompt": "Compare SQL and NoSQL databases and describe when you would choose each."}
+{"id": "gen_en_03", "suite": "gen", "category": "en", "prompt": "Give three practical tips for writing maintainable unit tests in a large codebase."}
+{"id": "gen_en_04", "suite": "gen", "category": "en", "prompt": "What causes ocean tides, and why are there usually two high tides each day?"}
+{"id": "gen_en_05", "suite": "gen", "category": "en", "prompt": "Explain the difference between precision and recall with a medical screening example."}
+{"id": "gen_en_06", "suite": "gen", "category": "en", "prompt": "Summarize the main trade-offs between monolithic and microservices architectures."}
+{"id": "gen_code_01", "suite": "gen", "category": "code", "prompt": "Write a Python function `two_sum(nums: list[int], target: int) -> list[int]` that returns the indices of two distinct elements summing to `target`. Return only valid Python code inside a ```python``` block.", "tests": ["assert sorted(two_sum([2, 7, 11, 15], 9)) == [0, 1]", "assert sorted(two_sum([3, 2, 4], 6)) == [1, 2]", "assert sorted(two_sum([3, 3], 6)) == [0, 1]"]}
+{"id": "gen_code_02", "suite": "gen", "category": "code", "prompt": "Write a Python function `is_valid_parens(s: str) -> bool` that checks whether a string containing only `()[]{}` has properly matched and nested brackets. Return only valid Python code inside a ```python``` block.", "tests": ["assert is_valid_parens('()[]{}') is True", "assert is_valid_parens('([)]') is False", "assert is_valid_parens('{[]}') is True", "assert is_valid_parens('') is True"]}
+{"id": "gen_code_03", "suite": "gen", "category": "code", "prompt": "Write a Python function `flatten(nested)` that recursively flattens arbitrarily nested lists into a single flat list while preserving order. Return only valid Python code inside a ```python``` block.", "tests": ["assert flatten([1, [2, [3, 4], 5], []]) == [1, 2, 3, 4, 5]", "assert flatten([]) == []", "assert flatten([[1], [[2]], 3]) == [1, 2, 3]"]}
+{"id": "gen_code_04", "suite": "gen", "category": "code", "prompt": "Write a Python function `rle_encode(s: str) -> list[tuple[str, int]]` that performs run-length encoding on a string (empty string returns `[]`). Return only valid Python code inside a ```python``` block.", "tests": ["assert rle_encode('aaabbc') == [('a', 3), ('b', 2), ('c', 1)]", "assert rle_encode('') == []", "assert rle_encode('x') == [('x', 1)]"]}
+{"id": "gen_code_05", "suite": "gen", "category": "code", "prompt": "Write a Python function `merge_sorted(a: list[int], b: list[int]) -> list[int]` that merges two sorted lists into a new sorted list in O(len(a)+len(b)) time. Return only valid Python code inside a ```python``` block.", "tests": ["assert merge_sorted([1, 3, 5], [2, 4, 6]) == [1, 2, 3, 4, 5, 6]", "assert merge_sorted([], [1, 2]) == [1, 2]", "assert merge_sorted([1, 1], [1, 2]) == [1, 1, 1, 2]"]}
+{"id": "gen_code_06", "suite": "gen", "category": "code", "prompt": "Write a Python function `longest_unique_substring_len(s: str) -> int` that returns the length of the longest substring without repeating characters. Return only valid Python code inside a ```python``` block.", "tests": ["assert longest_unique_substring_len('abcabcbb') == 3", "assert longest_unique_substring_len('bbbbb') == 1", "assert longest_unique_substring_len('') == 0", "assert longest_unique_substring_len('pwwkew') == 3"]}
+{"id": "gen_math_01", "suite": "gen", "category": "math", "prompt": "A train travels 180 km at 60 km/h and then 180 km at 90 km/h. What is its average speed for the entire trip? Show your calculation and clearly state the final number.", "expected_answer": "72"}
+{"id": "gen_math_02", "suite": "gen", "category": "math", "prompt": "Solve for x: 3(2x - 5) + 4 = 2(x + 7) - 1. Show each step and state the final value of x.", "expected_answer": "6"}
+{"id": "gen_math_03", "suite": "gen", "category": "math", "prompt": "How many distinct 4-letter arrangements can be formed using all the letters of the word 'NOON'? Explain briefly and state the final integer.", "expected_answer": "6"}

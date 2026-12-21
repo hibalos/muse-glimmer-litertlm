@@ -1,0 +1,358 @@
+{
+  "p1_2_composites": {
+    "decode::odml.cache_update": {
+      "count": 4,
+      "attrs": [
+        {
+          "cache_size": 67,
+          "head_size": 64,
+          "kv_cache_batch_size": 2
+        },
+        {
+          "cache_size": 67,
+          "head_size": 64,
+          "kv_cache_batch_size": 2
+        },
+        {
+          "cache_size": 67,
+          "head_size": 64,
+          "kv_cache_batch_size": 2
+        },
+        {
+          "cache_size": 67,
+          "head_size": 64,
+          "kv_cache_batch_size": 2
+        }
+      ]
+    },
+    "decode::odml.rms_norm": {
+      "count": 17,
+      "attrs": [
+        {
+          "epsilon": 9.999999747378752e-06
+        },
+        {
+          "epsilon": 9.99999993922529e-09
+        },
+        {
+          "epsilon": 9.999999747378752e-06
+        },
+        {
+          "epsilon": 9.99999993922529e-09
+        },
+        {
+          "epsilon": 9.999999747378752e-06
+        },
+        {
+          "epsilon": 9.99999993922529e-09
+        },
+        {
+          "epsilon": 9.999999747378752e-06
+        },
+        {
+          "epsilon": 9.99999993922529e-09
+        },
+        {
+          "epsilon": 9.999999747378752e-06
+        },
+        {
+          "epsilon": 9.99999993922529e-09
+        },
+        {
+          "epsilon": 9.999999747378752e-06
+        },
+        {
+          "epsilon": 9.99999993922529e-09
+        },
+        {
+          "epsilon": 9.999999747378752e-06
+        },
+        {
+          "epsilon": 9.99999993922529e-09
+        },
+        {
+          "epsilon": 9.999999747378752e-06
+        },
+        {
+          "epsilon": 9.99999993922529e-09
+        },
+        {
+          "epsilon": 9.999999747378752e-06
+        }
+      ]
+    },
+    "decode::odml.sdpa_transposed": {
+      "count": 4,
+      "attrs": [
+        {
+          "from_cache_update": true,
+          "is_causal": false,
+          "k_ts_idx": 2,
+          "v_ts_idx": 3
+        },
+        {
+          "from_cache_update": true,
+          "is_causal": false,
+          "k_ts_idx": 2,
+          "v_ts_idx": 3
+        },
+        {
+          "from_cache_update": true,
+          "is_causal": false,
+          "k_ts_idx": 2,
+          "v_ts_idx": 3
+        },
+        {
+          "from_cache_update": true,
+          "is_causal": true,
+          "k_ts_idx": 2,
+          "v_ts_idx": 3
+        }
+      ]
+    },
+    "prefill_16::odml.cache_update": {
+      "count": 4,
+      "attrs": [
+        {
+          "cache_size": 67,
+          "head_size": 64,
+          "kv_cache_batch_size": 2
+        },
+        {
+          "cache_size": 67,
+          "head_size": 64,
+          "kv_cache_batch_size": 2
+        },
+        {
+          "cache_size": 67,
+          "head_size": 64,
+          "kv_cache_batch_size": 2
+        },
+        {
+          "cache_size": 67,
+          "head_size": 64,
+          "kv_cache_batch_size": 2
+        }
+      ]
+    },
+    "prefill_16::odml.rms_norm": {
+      "count": 17,
+      "attrs": [
+        {
+          "epsilon": 9.999999747378752e-06
+        },
+        {
+          "epsilon": 9.99999993922529e-09
+        },
+        {
+          "epsilon": 9.999999747378752e-06
+        },
+        {
+          "epsilon": 9.99999993922529e-09
+        },
+        {
+          "epsilon": 9.999999747378752e-06
+        },
+        {
+          "epsilon": 9.99999993922529e-09
+        },
+        {
+          "epsilon": 9.999999747378752e-06
+        },
+        {
+          "epsilon": 9.99999993922529e-09
+        },
+        {
+          "epsilon": 9.999999747378752e-06
+        },
+        {
+          "epsilon": 9.99999993922529e-09
+        },
+        {
+          "epsilon": 9.999999747378752e-06
+        },
+        {
+          "epsilon": 9.99999993922529e-09
+        },
+        {
+          "epsilon": 9.999999747378752e-06
+        },
+        {
+          "epsilon": 9.99999993922529e-09
+        },
+        {
+          "epsilon": 9.999999747378752e-06
+        },
+        {
+          "epsilon": 9.99999993922529e-09
+        },
+        {
+          "epsilon": 9.999999747378752e-06
+        }
+      ]
+    },
+    "prefill_16::odml.sdpa_transposed": {
+      "count": 4,
+      "attrs": [
+        {
+          "from_cache_update": true,
+          "is_causal": false,
+          "k_ts_idx": 2,
+          "v_ts_idx": 3
+        },
+        {
+          "from_cache_update": true,
+          "is_causal": false,
+          "k_ts_idx": 2,
+          "v_ts_idx": 3
+        },
+        {
+          "from_cache_update": true,
+          "is_causal": false,
+          "k_ts_idx": 2,
+          "v_ts_idx": 3
+        },
+        {
+          "from_cache_update": true,
+          "is_causal": true,
+          "k_ts_idx": 2,
+          "v_ts_idx": 3
+        }
+      ]
+    },
+    "prefill_8::odml.cache_update": {
+      "count": 4,
+      "attrs": [
+        {
+          "cache_size": 67,
+          "head_size": 64,
+          "kv_cache_batch_size": 2
+        },
+        {
+          "cache_size": 67,
+          "head_size": 64,
+          "kv_cache_batch_size": 2
+        },
+        {
+          "cache_size": 67,
+          "head_size": 64,
+          "kv_cache_batch_size": 2
+        },
+        {
+          "cache_size": 67,
+          "head_size": 64,
+          "kv_cache_batch_size": 2
+        }
+      ]
+    },
+    "prefill_8::odml.rms_norm": {
+      "count": 17,
+      "attrs": [
+        {
+          "epsilon": 9.999999747378752e-06
+        },
+        {
+          "epsilon": 9.99999993922529e-09
+        },
+        {
+          "epsilon": 9.999999747378752e-06
+        },
+        {
+          "epsilon": 9.99999993922529e-09
+        },
+        {
+          "epsilon": 9.999999747378752e-06
+        },
+        {
+          "epsilon": 9.99999993922529e-09
+        },
+        {
+          "epsilon": 9.999999747378752e-06
+        },
+        {
+          "epsilon": 9.99999993922529e-09
+        },
+        {
+          "epsilon": 9.999999747378752e-06
+        },
+        {
+          "epsilon": 9.99999993922529e-09
+        },
+        {
+          "epsilon": 9.999999747378752e-06
+        },
+        {
+          "epsilon": 9.99999993922529e-09
+        },
+        {
+          "epsilon": 9.999999747378752e-06
+        },
+        {
+          "epsilon": 9.99999993922529e-09
+        },
+        {
+          "epsilon": 9.999999747378752e-06
+        },
+        {
+          "epsilon": 9.99999993922529e-09
+        },
+        {
+          "epsilon": 9.999999747378752e-06
+        }
+      ]
+    },
+    "prefill_8::odml.sdpa_transposed": {
+      "count": 4,
+      "attrs": [
+        {
+          "from_cache_update": true,
+          "is_causal": false,
+          "k_ts_idx": 2,
+          "v_ts_idx": 3
+        },
+        {
+          "from_cache_update": true,
+          "is_causal": false,
+          "k_ts_idx": 2,
+          "v_ts_idx": 3
+        },
+        {
+          "from_cache_update": true,
+          "is_causal": false,
+          "k_ts_idx": 2,
+          "v_ts_idx": 3
+        },
+        {
+          "from_cache_update": true,
+          "is_causal": true,
+          "k_ts_idx": 2,
+          "v_ts_idx": 3
+        }
+      ]
+    }
+  },
+  "p1_1_comp_on_parity": {
+    "passed": true,
+    "hf_attn_implementation": "eager",
+    "first_logits_max_abs_diff": 2.7997884899377823e-08,
+    "decode_8_max_abs_diffs": [
+      2.8405338525772095e-08,
+      3.119930624961853e-08,
+      9.12696123123169e-08,
+      3.818422555923462e-08,
+      4.330649971961975e-08,
+      6.239861249923706e-08,
+      3.864988684654236e-08,
+      5.587935447692871e-08
+    ],
+    "split_prefill_max_abs_diff": 2.7997884899377823e-08,
+    "sliding_boundaries_window16": {
+      "15": 8.440110832452774e-08,
+      "16": 4.377216100692749e-08,
+      "17": 4.330649971961975e-08,
+      "31": 5.029141902923584e-08,
+      "32": 4.6798959374427795e-08,
+      "33": 6.891787052154541e-08
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "committed_before_measurement": true,
+  "phase1_tiny": {
+    "patch_parity_atol": 1e-4,
+    "patch_parity_rtol": 1e-4,
+    "raw_tflite_fp32_max_abs_diff": 1e-3,
+    "max_tensor_rank_all_subgraphs": 4,
+    "require_nope_sensitivity": true,
+    "require_embedder_norm_parity": true,
+    "require_sliding_window_boundary_parity": true,
+    "sliding_boundary_lengths": [15, 16, 17, 31, 32, 33],
+    "require_gpu_composite_off_and_on": true,
+    "require_int4_tiny_export_and_bundle": true
+  },
+  "phase3_logits_24prompts": {
+    "nan_inf_count_max": 0,
+    "compare_against_hf_bf16_eager_vs_sdpa_noise_floor": true,
+    "int8_min_pearson_r": 0.99,
+    "int8_max_mean_kl": 0.05,
+    "int4_min_pearson_r": 0.95,
+    "int4_max_mean_kl": 0.50,
+    "note": "Thresholds committed before 30B measurement; INT4 is PTQ blockwise-32 vs official QAD Q4_K so quality metrics are positioned against both INT8 and HF BF16 noise floor."
+  },
+  "phase3_generation_21prompts": {
+    "max_new_tokens": 1024,
+    "reasoning_effort": "low",
+    "current_date": "2026-01-01",
+    "decoding": "greedy (top_k=1)",
+    "garbled_utf8_or_ufffd_max": 0,
+    "min_4gram_unique_ratio": 0.3,
+    "max_consecutive_identical_lines": 7,
+    "min_japanese_cjk_ratio": 0.30,
+    "code_prompts_require_ast_parse_and_asserts": true
+  },
+  "phase3_passkey": {
+    "lengths": [1024, 4096, 8192, 16384, 30720],
+    "positions": ["start", "middle", "end"],
+    "trials_per_cell": 3,
+    "sliding_window": 2048
+  },
+  "phase4_benchmark": {
+    "runs_per_cell": 3,
+    "aggregation": "median [min-max]",
+    "prompt_lengths": [128, 1024, 4096],
+    "decode_length": 256,
+    "long_context_prompt_length": 16384
+  }
+}

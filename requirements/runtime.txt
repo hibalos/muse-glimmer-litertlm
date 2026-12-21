@@ -1,0 +1,7 @@
+# Verified LiteRT-LM runtime environment (Python 3.11)
+litert-lm-nightly==0.22.0.dev20261219
+litert-lm-api-nightly==0.22.0.dev20261219
+litert-lm-builder-nightly==0.22.0.dev20261219
+# Optional NVIDIA TensorRT-RTX backend (Linux x86_64 / Windows x64):
+# ai-edge-litert-sdk-nvidia-nightly==2.6.0.dev20261219
+# tensorrt-rtx-cu12-libs==1.7.1.116

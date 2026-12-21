@@ -1,0 +1,75 @@
+{
+  "hardware_label": "NVIDIA GeForce RTX 5070 Ti (16 GB, Windows 11)",
+  "model_file": "model_30b_int4_c8192.litertlm",
+  "max_num_tokens": 8192,
+  "max_output_tokens": 48,
+  "position": "end",
+  "passkey": "635883",
+  "trials": [
+    {
+      "condition": "gpu_default_fp16",
+      "target_tokens": 4096,
+      "actual_prefill_tokens": 3926,
+      "result": "PASS",
+      "elapsed_sec": 11.79,
+      "output_snippet": " to=self<|message|>There is an important info hidden inside a lot irrelevant text. Find it and memorize it. I will quiz you about important information there.\\n\\n... The grass is green... repeated.\\n\\nThen: The pass key is 635883"
+    },
+    {
+      "condition": "gpu_default_fp16",
+      "target_tokens": 4500,
+      "actual_prefill_tokens": 4310,
+      "result": "FAIL",
+      "elapsed_sec": 11.33,
+      "output_snippet": " to the pass key. Reply ONLY with ONLY with the 6-digit number. Reply ONLY with the 6-digit number. Reply ONLY with the 6-digit number. Reply ONLY with the 6-digit number. Reply ONLY with the"
+    },
+    {
+      "condition": "gpu_default_fp16",
+      "target_tokens": 5120,
+      "actual_prefill_tokens": 4910,
+      "result": "FAIL",
+      "elapsed_sec": 13.5,
+      "output_snippet": " to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to"
+    },
+    {
+      "condition": "gpu_default_fp16",
+      "target_tokens": 6144,
+      "actual_prefill_tokens": 5894,
+      "result": "DEGRADED_SUBSTRING_MATCH",
+      "elapsed_sec": 15.41,
+      "output_snippet": " to=self<|message|>There is an important info hidden inside a lot irrelevant text. Find it and memorize it. I will quiz you about important information there.\\n\\nWe need parse.\\n\\nText contains: \"The pass key is 635883883. Remember it"
+    },
+    {
+      "condition": "gpu_default_fp16",
+      "target_tokens": 7168,
+      "actual_prefill_tokens": 6878,
+      "result": "FAIL",
+      "elapsed_sec": 17.89,
+      "output_snippet": " to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to"
+    },
+    {
+      "condition": "gpu_activation_float32",
+      "target_tokens": 7168,
+      "actual_prefill_tokens": 6878,
+      "result": "PASS",
+      "elapsed_sec": 264.13,
+      "output_snippet": " to=self<|message|>There is important info hidden... Find it and memorize it. I will quiz you...\\n\\nWe saw: The pass key is 635883. Remember it. 635883 is the pass key.\\n\\nThen question: What is the"
+    },
+    {
+      "condition": "cpu_default",
+      "target_tokens": 7168,
+      "actual_prefill_tokens": 6878,
+      "result": "PASS",
+      "elapsed_sec": 414.8,
+      "output_snippet": " to=self<|message|>There is important info hidden... Find it and memorize.\\n\\nWe saw: The pass key is 635883. Remember it. 635883 is the pass key.\\n\\nThen question: What is the pass key? Reply ONLY with"
+    },
+    {
+      "condition": "gpu_default_fp16_ringbuffers_false",
+      "target_tokens": 7168,
+      "actual_prefill_tokens": 6878,
+      "result": "FAIL",
+      "elapsed_sec": 20.25,
+      "output_snippet": " to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to to"
+    }
+  ],
+  "conclusion": "Switching GPU activations to ActivationDataType.FLOAT32 or running on CPU completely restores exact passkey retrieval at 6,878 tokens, whereas disabling ringbuffers_local_attention reproduces the identical collapse. This isolates the >=4.3k degradation specifically to the GPU FP16 activation precision path (consistent with FP16 RoPE rounding above position 2048/4096 and/or post_norm_eps=1e-8 FP16 underflow)."
+}

@@ -1,0 +1,269 @@
+{
+  "hardware_label": "NVIDIA RTX PRO 6000 Blackwell (96 GB, Linux)",
+  "os": "Linux 6.18.62 (x86_64)",
+  "litert_lm_version": "litert-lm, version 0.22.0.dev20261219",
+  "model_file": "model.litertlm",
+  "model_size_bytes": 15696494592,
+  "describe_rc": 0,
+  "describe_output": "========================================\n LiteRT-LM Model Info Report\n========================================\nFile: /tmp/model.litertlm\n\n[LLM Capabilities]\n  Supports Function Call: NO\n  Supports Thinking:      NO\n  Speculative Decoding:   NO\n  Max Vision Token Budget: -1\n  Min Runtime Version:    0.19.0\n  Vision Signature Selection: -1\n  Sampler Temp:           1.00\n  Sampler Top K:          64\n  Sampler Top P:          0.95\n  Max Context Tokens:     8192\n  Is Dynamic Context:     YES\n  Input Modalities:       Text\n  Text Backends:          CPU GPU\n  Text Default Backend:   CPU\n========================================",
+  "benchmarks": {
+    "cpu": [
+      {
+        "cmd": "/tmp/venv_rt/bin/litert-lm benchmark /tmp/model.litertlm --backend cpu -p 128 -d 16 --runs 1 --max-num-tokens 8192",
+        "returncode": 0,
+        "elapsed_sec": 71.94,
+        "vram": {
+          "idle_mib": 0,
+          "peak_mib": 0,
+          "delta_gib": 0.0,
+          "peak_gib": 0.0
+        },
+        "parsed": {
+          "prefill_tok_s": 50.36,
+          "decode_tok_s": 10.14,
+          "init_sec": 62.5618,
+          "ttft_sec": 2.6405,
+          "init_to_first_token_sec": 65.3123,
+          "peak_rss_kb": 17624408.0
+        },
+        "output_tail": "k/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\n\tCommand being timed: \"/tmp/venv_rt/bin/litert-lm benchmark /tmp/model.litertlm --backend cpu -p 128 -d 16 --runs 1 --max-num-tokens 8192\"\n\tUser time (seconds): 98.55\n\tSystem time (seconds): 5.62\n\tPercent of CPU this job got: 144%\n\tElapsed (wall clock) time (h:mm:ss or m:ss): 1:11.94\n\tAverage shared text size (kbytes): 0\n\tAverage unshared data size (kbytes): 0\n\tAverage stack size (kbytes): 0\n\tAverage total size (kbytes): 0\n\tMaximum resident set size (kbytes): 17624408\n\tAverage resident set size (kbytes): 0\n\tMajor (requiring I/O) page faults: 0\n\tMinor (reclaiming a frame) page faults: 1580860\n\tVoluntary context switches: 31283\n\tInvoluntary context switches: 511\n\tSwaps: 0\n\tFile system inputs: 0\n\tFile system outputs: 0\n\tSocket messages sent: 0\n\tSocket messages received: 0\n\tSignals delivered: 0\n\tPage size (bytes): 4096\n\tExit status: 0\n",
+        "label": "cold_p128_d16_r1"
+      },
+      {
+        "cmd": "/tmp/venv_rt/bin/litert-lm benchmark /tmp/model.litertlm --backend cpu -p 128 -d 256 --runs 3 --max-num-tokens 8192",
+        "returncode": 0,
+        "elapsed_sec": 145.73,
+        "vram": {
+          "idle_mib": 0,
+          "peak_mib": 0,
+          "delta_gib": 0.0,
+          "peak_gib": 0.0
+        },
+        "parsed": {
+          "prefill_tok_s": 50.38,
+          "decode_tok_s": 10.04,
+          "init_sec": 32.6793,
+          "ttft_sec": 2.6405,
+          "init_to_first_token_sec": 35.4265,
+          "peak_rss_kb": 17625288.0
+        },
+        "output_tail": "ils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\n\tCommand being timed: \"/tmp/venv_rt/bin/litert-lm benchmark /tmp/model.litertlm --backend cpu -p 128 -d 256 --runs 3 --max-num-tokens 8192\"\n\tUser time (seconds): 471.81\n\tSystem time (seconds): 3.82\n\tPercent of CPU this job got: 326%\n\tElapsed (wall clock) time (h:mm:ss or m:ss): 2:25.73\n\tAverage shared text size (kbytes): 0\n\tAverage unshared data size (kbytes): 0\n\tAverage stack size (kbytes): 0\n\tAverage total size (kbytes): 0\n\tMaximum resident set size (kbytes): 17625288\n\tAverage resident set size (kbytes): 0\n\tMajor (requiring I/O) page faults: 0\n\tMinor (reclaiming a frame) page faults: 1172978\n\tVoluntary context switches: 789249\n\tInvoluntary context switches: 1274\n\tSwaps: 0\n\tFile system inputs: 0\n\tFile system outputs: 0\n\tSocket messages sent: 0\n\tSocket messages received: 0\n\tSignals delivered: 0\n\tPage size (bytes): 4096\n\tExit status: 0\n",
+        "label": "p128_d256_r3"
+      },
+      {
+        "cmd": "/tmp/venv_rt/bin/litert-lm benchmark /tmp/model.litertlm --backend cpu -p 1024 -d 256 --runs 3 --max-num-tokens 8192",
+        "returncode": 0,
+        "elapsed_sec": 241.28,
+        "vram": {
+          "idle_mib": 0,
+          "peak_mib": 0,
+          "delta_gib": 0.0,
+          "peak_gib": 0.0
+        },
+        "parsed": {
+          "prefill_tok_s": 49.78,
+          "decode_tok_s": 8.03,
+          "init_sec": 32.8857,
+          "ttft_sec": 20.6951,
+          "init_to_first_token_sec": 53.5784,
+          "peak_rss_kb": 17906280.0
+        },
+        "output_tail": "ls.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\n\tCommand being timed: \"/tmp/venv_rt/bin/litert-lm benchmark /tmp/model.litertlm --backend cpu -p 1024 -d 256 --runs 3 --max-num-tokens 8192\"\n\tUser time (seconds): 836.90\n\tSystem time (seconds): 5.27\n\tPercent of CPU this job got: 349%\n\tElapsed (wall clock) time (h:mm:ss or m:ss): 4:01.27\n\tAverage shared text size (kbytes): 0\n\tAverage unshared data size (kbytes): 0\n\tAverage stack size (kbytes): 0\n\tAverage total size (kbytes): 0\n\tMaximum resident set size (kbytes): 17906280\n\tAverage resident set size (kbytes): 0\n\tMajor (requiring I/O) page faults: 0\n\tMinor (reclaiming a frame) page faults: 1254052\n\tVoluntary context switches: 903345\n\tInvoluntary context switches: 1963\n\tSwaps: 0\n\tFile system inputs: 0\n\tFile system outputs: 0\n\tSocket messages sent: 0\n\tSocket messages received: 0\n\tSignals delivered: 0\n\tPage size (bytes): 4096\n\tExit status: 0\n",
+        "label": "p1024_d256_r3"
+      },
+      {
+        "cmd": "/tmp/venv_rt/bin/litert-lm benchmark /tmp/model.litertlm --backend cpu -p 4096 -d 256 --runs 3 --max-num-tokens 8192",
+        "returncode": 0,
+        "elapsed_sec": 548.94,
+        "vram": {
+          "idle_mib": 0,
+          "peak_mib": 0,
+          "delta_gib": 0.0,
+          "peak_gib": 0.0
+        },
+        "parsed": {
+          "prefill_tok_s": 45.98,
+          "decode_tok_s": 6.5,
+          "init_sec": 33.005,
+          "ttft_sec": 89.2374,
+          "init_to_first_token_sec": 123.132,
+          "peak_rss_kb": 17933256.0
+        },
+        "output_tail": ".cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\n\tCommand being timed: \"/tmp/venv_rt/bin/litert-lm benchmark /tmp/model.litertlm --backend cpu -p 4096 -d 256 --runs 3 --max-num-tokens 8192\"\n\tUser time (seconds): 2058.40\n\tSystem time (seconds): 6.09\n\tPercent of CPU this job got: 376%\n\tElapsed (wall clock) time (h:mm:ss or m:ss): 9:08.93\n\tAverage shared text size (kbytes): 0\n\tAverage unshared data size (kbytes): 0\n\tAverage stack size (kbytes): 0\n\tAverage total size (kbytes): 0\n\tMaximum resident set size (kbytes): 17933256\n\tAverage resident set size (kbytes): 0\n\tMajor (requiring I/O) page faults: 0\n\tMinor (reclaiming a frame) page faults: 1261223\n\tVoluntary context switches: 1004126\n\tInvoluntary context switches: 3534\n\tSwaps: 0\n\tFile system inputs: 0\n\tFile system outputs: 0\n\tSocket messages sent: 0\n\tSocket messages received: 0\n\tSignals delivered: 0\n\tPage size (bytes): 4096\n\tExit status: 0\n",
+        "label": "p4096_d256_r3"
+      }
+    ],
+    "gpu": [
+      {
+        "cmd": "/tmp/venv_rt/bin/litert-lm benchmark /tmp/model.litertlm --backend gpu -p 128 -d 16 --runs 1 --max-num-tokens 8192",
+        "returncode": 0,
+        "elapsed_sec": 0.96,
+        "vram": {
+          "idle_mib": 0,
+          "peak_mib": 0,
+          "delta_gib": 0.0,
+          "peak_gib": 0.0
+        },
+        "parsed": {
+          "prefill_tok_s": null,
+          "decode_tok_s": null,
+          "init_sec": null,
+          "ttft_sec": null,
+          "init_to_first_token_sec": null,
+          "peak_rss_kb": 588464.0
+        },
+        "output_tail": "h VK_ERROR_INCOMPATIBLE_DRIVER\n    at CheckVkSuccessImpl (third_party/dawn/src/dawn/native/vulkan/VulkanError.cpp:106)\n\nERROR: [delegate_webgpu.cc:386] Failed to initialize WebGPU environment: INTERNAL: No adapters found\nWARNING: Logging before InitGoogle() is written to STDERR\nE0000 00:00:1797827583.171940    1980 delegate_webgpu.cc:794] Failed to get or create delegate WebGPU environment: INTERNAL: Failed to initialize WebGPU environment\n=== Source Location Trace: ===\nthird_party/odml/litert/ml_drift/delegate/delegate_webgpu.cc:459\nERROR: [litert_compiled_model.cc:82] Failed to create compiled model: ERROR: [third_party/odml/litert/litert/runtime/compiled_model.cc:1645]\nTraceback (most recent call last):\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm_cli/commands/benchmark.py\", line 202, in run_benchmark\n    warmup_info = benchmark_obj.run()\n                  ^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm/benchmark.py\", line 233, in run\n    engine_ptr = self._get_or_create_engine()\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm/benchmark.py\", line 214, in _get_or_create_engine\n    self._engine_ptr = create_checked(\n                       ^^^^^^^^^^^^^^^\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm/_ffi.py\", line 1681, in create_checked\n    call_checked(lib, func_name, *args, ctypes.byref(out))\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm/_ffi.py\", line 1657, in call_checked\n    check_status(lib, func_name, getattr(lib, func_name)(*args))\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm/_ffi.py\", line 1640, in check_status\n    raise LiteRtLmError(\nlitert_lm._ffi.LiteRtLmError: litert_lm_engine_create failed with status UNKNOWN (2): UNKNOWN: ERROR: [third_party/odml/litert_lm/runtime/executor/llm_litert_compiled_model_executor_factory.cc:286]\n└ ERROR: [third_party/odml/litert_lm/runtime/executor/llm_litert_compiled_model_executor.cc:3124]\n└ ERROR: [third_party/odml/litert/litert/cc/litert_compiled_model.h:2090]\n└ ERROR: [third_party/odml/litert/litert/runtime/compiled_model.cc:1645]\n\tCommand being timed: \"/tmp/venv_rt/bin/litert-lm benchmark /tmp/model.litertlm --backend gpu -p 128 -d 16 --runs 1 --max-num-tokens 8192\"\n\tUser time (seconds): 4.81\n\tSystem time (seconds): 0.16\n\tPercent of CPU this job got: 522%\n\tElapsed (wall clock) time (h:mm:ss or m:ss): 0:00.95\n\tAverage shared text size (kbytes): 0\n\tAverage unshared data size (kbytes): 0\n\tAverage stack size (kbytes): 0\n\tAverage total size (kbytes): 0\n\tMaximum resident set size (kbytes): 588464\n\tAverage resident set size (kbytes): 0\n\tMajor (requiring I/O) page faults: 0\n\tMinor (reclaiming a frame) page faults: 138774\n\tVoluntary context switches: 31\n\tInvoluntary context switches: 182\n\tSwaps: 0\n\tFile system inputs: 0\n\tFile system outputs: 0\n\tSocket messages sent: 0\n\tSocket messages received: 0\n\tSignals delivered: 0\n\tPage size (bytes): 4096\n\tExit status: 0\n",
+        "label": "cold_p128_d16_r1"
+      },
+      {
+        "cmd": "/tmp/venv_rt/bin/litert-lm benchmark /tmp/model.litertlm --backend gpu -p 128 -d 256 --runs 3 --max-num-tokens 8192",
+        "returncode": 0,
+        "elapsed_sec": 0.94,
+        "vram": {
+          "idle_mib": 0,
+          "peak_mib": 0,
+          "delta_gib": 0.0,
+          "peak_gib": 0.0
+        },
+        "parsed": {
+          "prefill_tok_s": null,
+          "decode_tok_s": null,
+          "init_sec": null,
+          "ttft_sec": null,
+          "init_to_first_token_sec": null,
+          "peak_rss_kb": 588356.0
+        },
+        "output_tail": "VK_ERROR_INCOMPATIBLE_DRIVER\n    at CheckVkSuccessImpl (third_party/dawn/src/dawn/native/vulkan/VulkanError.cpp:106)\n\nERROR: [delegate_webgpu.cc:386] Failed to initialize WebGPU environment: INTERNAL: No adapters found\nWARNING: Logging before InitGoogle() is written to STDERR\nE0000 00:00:1797827586.261559    2008 delegate_webgpu.cc:794] Failed to get or create delegate WebGPU environment: INTERNAL: Failed to initialize WebGPU environment\n=== Source Location Trace: === \nthird_party/odml/litert/ml_drift/delegate/delegate_webgpu.cc:459\nERROR: [litert_compiled_model.cc:82] Failed to create compiled model: ERROR: [third_party/odml/litert/litert/runtime/compiled_model.cc:1645]\nTraceback (most recent call last):\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm_cli/commands/benchmark.py\", line 202, in run_benchmark\n    warmup_info = benchmark_obj.run()\n                  ^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm/benchmark.py\", line 233, in run\n    engine_ptr = self._get_or_create_engine()\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm/benchmark.py\", line 214, in _get_or_create_engine\n    self._engine_ptr = create_checked(\n                       ^^^^^^^^^^^^^^^\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm/_ffi.py\", line 1681, in create_checked\n    call_checked(lib, func_name, *args, ctypes.byref(out))\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm/_ffi.py\", line 1657, in call_checked\n    check_status(lib, func_name, getattr(lib, func_name)(*args))\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm/_ffi.py\", line 1640, in check_status\n    raise LiteRtLmError(\nlitert_lm._ffi.LiteRtLmError: litert_lm_engine_create failed with status UNKNOWN (2): UNKNOWN: ERROR: [third_party/odml/litert_lm/runtime/executor/llm_litert_compiled_model_executor_factory.cc:286]\n└ ERROR: [third_party/odml/litert_lm/runtime/executor/llm_litert_compiled_model_executor.cc:3124]\n└ ERROR: [third_party/odml/litert/litert/cc/litert_compiled_model.h:2090]\n└ ERROR: [third_party/odml/litert/litert/runtime/compiled_model.cc:1645]\n\tCommand being timed: \"/tmp/venv_rt/bin/litert-lm benchmark /tmp/model.litertlm --backend gpu -p 128 -d 256 --runs 3 --max-num-tokens 8192\"\n\tUser time (seconds): 4.81\n\tSystem time (seconds): 0.12\n\tPercent of CPU this job got: 526%\n\tElapsed (wall clock) time (h:mm:ss or m:ss): 0:00.93\n\tAverage shared text size (kbytes): 0\n\tAverage unshared data size (kbytes): 0\n\tAverage stack size (kbytes): 0\n\tAverage total size (kbytes): 0\n\tMaximum resident set size (kbytes): 588356\n\tAverage resident set size (kbytes): 0\n\tMajor (requiring I/O) page faults: 0\n\tMinor (reclaiming a frame) page faults: 138794\n\tVoluntary context switches: 31\n\tInvoluntary context switches: 174\n\tSwaps: 0\n\tFile system inputs: 0\n\tFile system outputs: 0\n\tSocket messages sent: 0\n\tSocket messages received: 0\n\tSignals delivered: 0\n\tPage size (bytes): 4096\n\tExit status: 0\n",
+        "label": "p128_d256_r3"
+      },
+      {
+        "cmd": "/tmp/venv_rt/bin/litert-lm benchmark /tmp/model.litertlm --backend gpu -p 1024 -d 256 --runs 3 --max-num-tokens 8192",
+        "returncode": 0,
+        "elapsed_sec": 0.98,
+        "vram": {
+          "idle_mib": 0,
+          "peak_mib": 0,
+          "delta_gib": 0.0,
+          "peak_gib": 0.0
+        },
+        "parsed": {
+          "prefill_tok_s": null,
+          "decode_tok_s": null,
+          "init_sec": null,
+          "ttft_sec": null,
+          "init_to_first_token_sec": null,
+          "peak_rss_kb": 588560.0
+        },
+        "output_tail": "K_ERROR_INCOMPATIBLE_DRIVER\n    at CheckVkSuccessImpl (third_party/dawn/src/dawn/native/vulkan/VulkanError.cpp:106)\n\nERROR: [delegate_webgpu.cc:386] Failed to initialize WebGPU environment: INTERNAL: No adapters found\nWARNING: Logging before InitGoogle() is written to STDERR\nE0000 00:00:1797827589.379383    2036 delegate_webgpu.cc:794] Failed to get or create delegate WebGPU environment: INTERNAL: Failed to initialize WebGPU environment\n=== Source Location Trace: === \nthird_party/odml/litert/ml_drift/delegate/delegate_webgpu.cc:459\nERROR: [litert_compiled_model.cc:82] Failed to create compiled model: ERROR: [third_party/odml/litert/litert/runtime/compiled_model.cc:1645]\nTraceback (most recent call last):\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm_cli/commands/benchmark.py\", line 202, in run_benchmark\n    warmup_info = benchmark_obj.run()\n                  ^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm/benchmark.py\", line 233, in run\n    engine_ptr = self._get_or_create_engine()\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm/benchmark.py\", line 214, in _get_or_create_engine\n    self._engine_ptr = create_checked(\n                       ^^^^^^^^^^^^^^^\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm/_ffi.py\", line 1681, in create_checked\n    call_checked(lib, func_name, *args, ctypes.byref(out))\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm/_ffi.py\", line 1657, in call_checked\n    check_status(lib, func_name, getattr(lib, func_name)(*args))\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm/_ffi.py\", line 1640, in check_status\n    raise LiteRtLmError(\nlitert_lm._ffi.LiteRtLmError: litert_lm_engine_create failed with status UNKNOWN (2): UNKNOWN: ERROR: [third_party/odml/litert_lm/runtime/executor/llm_litert_compiled_model_executor_factory.cc:286]\n└ ERROR: [third_party/odml/litert_lm/runtime/executor/llm_litert_compiled_model_executor.cc:3124]\n└ ERROR: [third_party/odml/litert/litert/cc/litert_compiled_model.h:2090]\n└ ERROR: [third_party/odml/litert/litert/runtime/compiled_model.cc:1645]\n\tCommand being timed: \"/tmp/venv_rt/bin/litert-lm benchmark /tmp/model.litertlm --backend gpu -p 1024 -d 256 --runs 3 --max-num-tokens 8192\"\n\tUser time (seconds): 4.80\n\tSystem time (seconds): 0.13\n\tPercent of CPU this job got: 506%\n\tElapsed (wall clock) time (h:mm:ss or m:ss): 0:00.97\n\tAverage shared text size (kbytes): 0\n\tAverage unshared data size (kbytes): 0\n\tAverage stack size (kbytes): 0\n\tAverage total size (kbytes): 0\n\tMaximum resident set size (kbytes): 588560\n\tAverage resident set size (kbytes): 0\n\tMajor (requiring I/O) page faults: 0\n\tMinor (reclaiming a frame) page faults: 138765\n\tVoluntary context switches: 42\n\tInvoluntary context switches: 157\n\tSwaps: 0\n\tFile system inputs: 0\n\tFile system outputs: 0\n\tSocket messages sent: 0\n\tSocket messages received: 0\n\tSignals delivered: 0\n\tPage size (bytes): 4096\n\tExit status: 0\n",
+        "label": "p1024_d256_r3"
+      },
+      {
+        "cmd": "/tmp/venv_rt/bin/litert-lm benchmark /tmp/model.litertlm --backend gpu -p 4096 -d 256 --runs 3 --max-num-tokens 8192",
+        "returncode": 0,
+        "elapsed_sec": 0.96,
+        "vram": {
+          "idle_mib": 0,
+          "peak_mib": 0,
+          "delta_gib": 0.0,
+          "peak_gib": 0.0
+        },
+        "parsed": {
+          "prefill_tok_s": null,
+          "decode_tok_s": null,
+          "init_sec": null,
+          "ttft_sec": null,
+          "init_to_first_token_sec": null,
+          "peak_rss_kb": 588004.0
+        },
+        "output_tail": "K_ERROR_INCOMPATIBLE_DRIVER\n    at CheckVkSuccessImpl (third_party/dawn/src/dawn/native/vulkan/VulkanError.cpp:106)\n\nERROR: [delegate_webgpu.cc:386] Failed to initialize WebGPU environment: INTERNAL: No adapters found\nWARNING: Logging before InitGoogle() is written to STDERR\nE0000 00:00:1797827592.407963    2064 delegate_webgpu.cc:794] Failed to get or create delegate WebGPU environment: INTERNAL: Failed to initialize WebGPU environment\n=== Source Location Trace: === \nthird_party/odml/litert/ml_drift/delegate/delegate_webgpu.cc:459\nERROR: [litert_compiled_model.cc:82] Failed to create compiled model: ERROR: [third_party/odml/litert/litert/runtime/compiled_model.cc:1645]\nTraceback (most recent call last):\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm_cli/commands/benchmark.py\", line 202, in run_benchmark\n    warmup_info = benchmark_obj.run()\n                  ^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm/benchmark.py\", line 233, in run\n    engine_ptr = self._get_or_create_engine()\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm/benchmark.py\", line 214, in _get_or_create_engine\n    self._engine_ptr = create_checked(\n                       ^^^^^^^^^^^^^^^\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm/_ffi.py\", line 1681, in create_checked\n    call_checked(lib, func_name, *args, ctypes.byref(out))\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm/_ffi.py\", line 1657, in call_checked\n    check_status(lib, func_name, getattr(lib, func_name)(*args))\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm/_ffi.py\", line 1640, in check_status\n    raise LiteRtLmError(\nlitert_lm._ffi.LiteRtLmError: litert_lm_engine_create failed with status UNKNOWN (2): UNKNOWN: ERROR: [third_party/odml/litert_lm/runtime/executor/llm_litert_compiled_model_executor_factory.cc:286]\n└ ERROR: [third_party/odml/litert_lm/runtime/executor/llm_litert_compiled_model_executor.cc:3124]\n└ ERROR: [third_party/odml/litert/litert/cc/litert_compiled_model.h:2090]\n└ ERROR: [third_party/odml/litert/litert/runtime/compiled_model.cc:1645]\n\tCommand being timed: \"/tmp/venv_rt/bin/litert-lm benchmark /tmp/model.litertlm --backend gpu -p 4096 -d 256 --runs 3 --max-num-tokens 8192\"\n\tUser time (seconds): 4.78\n\tSystem time (seconds): 0.17\n\tPercent of CPU this job got: 517%\n\tElapsed (wall clock) time (h:mm:ss or m:ss): 0:00.95\n\tAverage shared text size (kbytes): 0\n\tAverage unshared data size (kbytes): 0\n\tAverage stack size (kbytes): 0\n\tAverage total size (kbytes): 0\n\tMaximum resident set size (kbytes): 588004\n\tAverage resident set size (kbytes): 0\n\tMajor (requiring I/O) page faults: 0\n\tMinor (reclaiming a frame) page faults: 138762\n\tVoluntary context switches: 25\n\tInvoluntary context switches: 311\n\tSwaps: 0\n\tFile system inputs: 0\n\tFile system outputs: 0\n\tSocket messages sent: 0\n\tSocket messages received: 0\n\tSignals delivered: 0\n\tPage size (bytes): 4096\n\tExit status: 0\n",
+        "label": "p4096_d256_r3"
+      }
+    ],
+    "npu": [
+      {
+        "cmd": "/tmp/venv_rt/bin/litert-lm benchmark /tmp/model.litertlm --backend npu -p 128 -d 16 --runs 1 --max-num-tokens 8192",
+        "returncode": 0,
+        "elapsed_sec": 0.39,
+        "vram": {
+          "idle_mib": 0,
+          "peak_mib": 0,
+          "delta_gib": 0.0,
+          "peak_gib": 0.0
+        },
+        "parsed": {
+          "prefill_tok_s": null,
+          "decode_tok_s": null,
+          "init_sec": null,
+          "ttft_sec": null,
+          "init_to_first_token_sec": null,
+          "peak_rss_kb": 85836.0
+        },
+        "output_tail": "An error occurred during benchmarking\n\nTraceback (most recent call last):\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm_cli/commands/benchmark.py\", line 124, in run_benchmark\n    backend_val = model.parse_backend(\n                  ^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm_cli/model.py\", line 358, in parse_backend\n    return _create_backend_obj(\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm_cli/model.py\", line 247, in _create_backend_obj\n    return litert_lm.Backend.NPU()\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<string>\", line 4, in __init__\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm/interfaces.py\", line 135, in __post_init__\n    self, \"litert_dispatch_lib_dir\", _npu.resolve_dispatch_lib_dir()\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm/_npu.py\", line 319, in resolve_dispatch_lib_dir\n    raise RuntimeError(\nRuntimeError: NPU is supported only for NVIDIA TensorRT-RTX and on Windows (Intel OpenVINO on x64, Qualcomm on ARM64). NVIDIA's dispatch library or driver was not found. Current platform is 'linux'.\n\tCommand being timed: \"/tmp/venv_rt/bin/litert-lm benchmark /tmp/model.litertlm --backend npu -p 128 -d 16 --runs 1 --max-num-tokens 8192\"\n\tUser time (seconds): 4.32\n\tSystem time (seconds): 0.06\n\tPercent of CPU this job got: 1142%\n\tElapsed (wall clock) time (h:mm:ss or m:ss): 0:00.38\n\tAverage shared text size (kbytes): 0\n\tAverage unshared data size (kbytes): 0\n\tAverage stack size (kbytes): 0\n\tAverage total size (kbytes): 0\n\tMaximum resident set size (kbytes): 85836\n\tAverage resident set size (kbytes): 0\n\tMajor (requiring I/O) page faults: 0\n\tMinor (reclaiming a frame) page faults: 12893\n\tVoluntary context switches: 23\n\tInvoluntary context switches: 320\n\tSwaps: 0\n\tFile system inputs: 0\n\tFile system outputs: 0\n\tSocket messages sent: 0\n\tSocket messages received: 0\n\tSignals delivered: 0\n\tPage size (bytes): 4096\n\tExit status: 0\n",
+        "label": "cold_p128_d16_r1"
+      },
+      {
+        "cmd": "/tmp/venv_rt/bin/litert-lm benchmark /tmp/model.litertlm --backend npu -p 128 -d 256 --runs 3 --max-num-tokens 8192",
+        "returncode": 0,
+        "elapsed_sec": 0.33,
+        "vram": {
+          "idle_mib": 0,
+          "peak_mib": 0,
+          "delta_gib": 0.0,
+          "peak_gib": 0.0
+        },
+        "parsed": {
+          "prefill_tok_s": null,
+          "decode_tok_s": null,
+          "init_sec": null,
+          "ttft_sec": null,
+          "init_to_first_token_sec": null,
+          "peak_rss_kb": 85580.0
+        },
+        "output_tail": "An error occurred during benchmarking\n\nTraceback (most recent call last):\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm_cli/commands/benchmark.py\", line 124, in run_benchmark\n    backend_val = model.parse_backend(\n                  ^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm_cli/model.py\", line 358, in parse_backend\n    return _create_backend_obj(\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm_cli/model.py\", line 247, in _create_backend_obj\n    return litert_lm.Backend.NPU()\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<string>\", line 4, in __init__\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm/interfaces.py\", line 135, in __post_init__\n    self, \"litert_dispatch_lib_dir\", _npu.resolve_dispatch_lib_dir()\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm/_npu.py\", line 319, in resolve_dispatch_lib_dir\n    raise RuntimeError(\nRuntimeError: NPU is supported only for NVIDIA TensorRT-RTX and on Windows (Intel OpenVINO on x64, Qualcomm on ARM64). NVIDIA's dispatch library or driver was not found. Current platform is 'linux'.\n\tCommand being timed: \"/tmp/venv_rt/bin/litert-lm benchmark /tmp/model.litertlm --backend npu -p 128 -d 256 --runs 3 --max-num-tokens 8192\"\n\tUser time (seconds): 3.64\n\tSystem time (seconds): 0.04\n\tPercent of CPU this job got: 1134%\n\tElapsed (wall clock) time (h:mm:ss or m:ss): 0:00.32\n\tAverage shared text size (kbytes): 0\n\tAverage unshared data size (kbytes): 0\n\tAverage stack size (kbytes): 0\n\tAverage total size (kbytes): 0\n\tMaximum resident set size (kbytes): 85580\n\tAverage resident set size (kbytes): 0\n\tMajor (requiring I/O) page faults: 0\n\tMinor (reclaiming a frame) page faults: 12931\n\tVoluntary context switches: 18\n\tInvoluntary context switches: 135\n\tSwaps: 0\n\tFile system inputs: 0\n\tFile system outputs: 0\n\tSocket messages sent: 0\n\tSocket messages received: 0\n\tSignals delivered: 0\n\tPage size (bytes): 4096\n\tExit status: 0\n",
+        "label": "p128_d256_r3"
+      },
+      {
+        "cmd": "/tmp/venv_rt/bin/litert-lm benchmark /tmp/model.litertlm --backend npu -p 1024 -d 256 --runs 3 --max-num-tokens 8192",
+        "returncode": 0,
+        "elapsed_sec": 0.3,
+        "vram": {
+          "idle_mib": 0,
+          "peak_mib": 0,
+          "delta_gib": 0.0,
+          "peak_gib": 0.0
+        },
+        "parsed": {
+          "prefill_tok_s": null,
+          "decode_tok_s": null,
+          "init_sec": null,
+          "ttft_sec": null,
+          "init_to_first_token_sec": null,
+          "peak_rss_kb": 85532.0
+        },
+        "output_tail": "An error occurred during benchmarking\n\nTraceback (most recent call last):\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm_cli/commands/benchmark.py\", line 124, in run_benchmark\n    backend_val = model.parse_backend(\n                  ^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm_cli/model.py\", line 358, in parse_backend\n    return _create_backend_obj(\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm_cli/model.py\", line 247, in _create_backend_obj\n    return litert_lm.Backend.NPU()\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<string>\", line 4, in __init__\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm/interfaces.py\", line 135, in __post_init__\n    self, \"litert_dispatch_lib_dir\", _npu.resolve_dispatch_lib_dir()\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm/_npu.py\", line 319, in resolve_dispatch_lib_dir\n    raise RuntimeError(\nRuntimeError: NPU is supported only for NVIDIA TensorRT-RTX and on Windows (Intel OpenVINO on x64, Qualcomm on ARM64). NVIDIA's dispatch library or driver was not found. Current platform is 'linux'.\n\tCommand being timed: \"/tmp/venv_rt/bin/litert-lm benchmark /tmp/model.litertlm --backend npu -p 1024 -d 256 --runs 3 --max-num-tokens 8192\"\n\tUser time (seconds): 2.95\n\tSystem time (seconds): 0.03\n\tPercent of CPU this job got: 990%\n\tElapsed (wall clock) time (h:mm:ss or m:ss): 0:00.30\n\tAverage shared text size (kbytes): 0\n\tAverage unshared data size (kbytes): 0\n\tAverage stack size (kbytes): 0\n\tAverage total size (kbytes): 0\n\tMaximum resident set size (kbytes): 85532\n\tAverage resident set size (kbytes): 0\n\tMajor (requiring I/O) page faults: 0\n\tMinor (reclaiming a frame) page faults: 12899\n\tVoluntary context switches: 16\n\tInvoluntary context switches: 216\n\tSwaps: 0\n\tFile system inputs: 0\n\tFile system outputs: 0\n\tSocket messages sent: 0\n\tSocket messages received: 0\n\tSignals delivered: 0\n\tPage size (bytes): 4096\n\tExit status: 0\n",
+        "label": "p1024_d256_r3"
+      },
+      {
+        "cmd": "/tmp/venv_rt/bin/litert-lm benchmark /tmp/model.litertlm --backend npu -p 4096 -d 256 --runs 3 --max-num-tokens 8192",
+        "returncode": 0,
+        "elapsed_sec": 0.35,
+        "vram": {
+          "idle_mib": 0,
+          "peak_mib": 0,
+          "delta_gib": 0.0,
+          "peak_gib": 0.0
+        },
+        "parsed": {
+          "prefill_tok_s": null,
+          "decode_tok_s": null,
+          "init_sec": null,
+          "ttft_sec": null,
+          "init_to_first_token_sec": null,
+          "peak_rss_kb": 85488.0
+        },
+        "output_tail": "An error occurred during benchmarking\n\nTraceback (most recent call last):\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm_cli/commands/benchmark.py\", line 124, in run_benchmark\n    backend_val = model.parse_backend(\n                  ^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm_cli/model.py\", line 358, in parse_backend\n    return _create_backend_obj(\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm_cli/model.py\", line 247, in _create_backend_obj\n    return litert_lm.Backend.NPU()\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<string>\", line 4, in __init__\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm/interfaces.py\", line 135, in __post_init__\n    self, \"litert_dispatch_lib_dir\", _npu.resolve_dispatch_lib_dir()\n                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/venv_rt/lib/python3.11/site-packages/litert_lm/_npu.py\", line 319, in resolve_dispatch_lib_dir\n    raise RuntimeError(\nRuntimeError: NPU is supported only for NVIDIA TensorRT-RTX and on Windows (Intel OpenVINO on x64, Qualcomm on ARM64). NVIDIA's dispatch library or driver was not found. Current platform is 'linux'.\n\tCommand being timed: \"/tmp/venv_rt/bin/litert-lm benchmark /tmp/model.litertlm --backend npu -p 4096 -d 256 --runs 3 --max-num-tokens 8192\"\n\tUser time (seconds): 3.69\n\tSystem time (seconds): 0.02\n\tPercent of CPU this job got: 1062%\n\tElapsed (wall clock) time (h:mm:ss or m:ss): 0:00.35\n\tAverage shared text size (kbytes): 0\n\tAverage unshared data size (kbytes): 0\n\tAverage stack size (kbytes): 0\n\tAverage total size (kbytes): 0\n\tMaximum resident set size (kbytes): 85488\n\tAverage resident set size (kbytes): 0\n\tMajor (requiring I/O) page faults: 0\n\tMinor (reclaiming a frame) page faults: 12913\n\tVoluntary context switches: 18\n\tInvoluntary context switches: 211\n\tSwaps: 0\n\tFile system inputs: 0\n\tFile system outputs: 0\n\tSocket messages sent: 0\n\tSocket messages received: 0\n\tSignals delivered: 0\n\tPage size (bytes): 4096\n\tExit status: 0\n",
+        "label": "p4096_d256_r3"
+      }
+    ]
+  }
+}

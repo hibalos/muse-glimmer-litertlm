@@ -1,0 +1,120 @@
+{
+  "tests": {
+    "1_patch_parity": {
+      "passed": true,
+      "norm_edge_cases": {
+        "zeros": {
+          "centered_max_diff": 0.0,
+          "final_max_diff": 0.0,
+          "weightless_max_diff": 0.0
+        },
+        "tiny_1e-6": {
+          "centered_max_diff": 0.0,
+          "final_max_diff": 0.0,
+          "weightless_max_diff": 0.0
+        },
+        "low_var": {
+          "centered_max_diff": 0.0,
+          "final_max_diff": 0.0,
+          "weightless_max_diff": 0.0
+        },
+        "large_amp": {
+          "centered_max_diff": 0.0,
+          "final_max_diff": 0.0,
+          "weightless_max_diff": 0.0
+        }
+      }
+    },
+    "2_torch_export": {
+      "passed": true
+    },
+    "3_v2_weights_resolvable": {
+      "passed": true,
+      "num_resolved": 92
+    },
+    "4a_v2_export_fp32_comp_off": {
+      "passed": true,
+      "model_rank_check": {
+        "path": "model.tflite",
+        "num_subgraphs": 46,
+        "total_tensors": 1410,
+        "max_rank_allowed": 4,
+        "violations": [],
+        "passed": true
+      },
+      "embedder_rank_check": {
+        "path": "embedder.tflite",
+        "num_subgraphs": 3,
+        "total_tensors": 53,
+        "max_rank_allowed": 4,
+        "violations": [],
+        "passed": true
+      }
+    },
+    "4b_v2_export_fp32_comp_on": {
+      "passed": true,
+      "model_rank_check": {
+        "path": "model.tflite",
+        "num_subgraphs": 78,
+        "total_tensors": 1933,
+        "max_rank_allowed": 4,
+        "violations": [],
+        "passed": true
+      },
+      "embedder_rank_check": {
+        "path": "embedder.tflite",
+        "num_subgraphs": 3,
+        "total_tensors": 53,
+        "max_rank_allowed": 4,
+        "violations": [],
+        "passed": true
+      }
+    },
+    "5_raw_tflite_parity": {
+      "passed": true,
+      "first_logits_max_abs_diff": 4.470348358154297e-08,
+      "decode_8_max_abs_diffs": [
+        3.659806679934263e-08,
+        3.550667315721512e-08,
+        9.592622518539429e-08,
+        3.608874976634979e-08,
+        4.284083843231201e-08,
+        6.076879799365997e-08,
+        3.655441105365753e-08,
+        7.159542292356491e-08
+      ],
+      "split_prefill_max_abs_diff": 4.470348358154297e-08
+    },
+    "6_nope_sensitivity": {
+      "passed": true,
+      "nope_off_max_abs_diff": 0.009330475702881813
+    },
+    "7_embedder_norm_parity": {
+      "passed": true,
+      "with_embed_norm_max_abs_diff": 2.384185791015625e-07,
+      "without_embed_norm_max_abs_diff": 3.4905476570129395
+    },
+    "8_sliding_window_boundaries": {
+      "passed": true,
+      "max_abs_diff_by_len": {
+        "15": 7.648486644029617e-08,
+        "16": 3.91155481338501e-08,
+        "17": 6.05359673500061e-08,
+        "31": 3.262539394199848e-08,
+        "32": 3.166496753692627e-08,
+        "33": 5.8673322200775146e-08
+      }
+    },
+    "9_gqa16_export": {
+      "passed": true,
+      "rank_check": {
+        "path": "model.tflite",
+        "num_subgraphs": 78,
+        "total_tensors": 1914,
+        "max_rank_allowed": 4,
+        "violations": [],
+        "passed": true
+      }
+    }
+  }
+}

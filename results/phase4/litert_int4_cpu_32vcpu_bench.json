@@ -1,0 +1,77 @@
+{
+  "hardware_label": "Linux x86_64 (32 vCPU, 256 GiB RAM)",
+  "os": "Linux 7.0.0-1021-gcp (x86_64)",
+  "litert_lm_version": "litert-lm, version 0.22.0.dev20261219",
+  "model_file": "model.litertlm",
+  "model_size_bytes": 15696494592,
+  "describe_rc": 0,
+  "describe_output": "========================================\n LiteRT-LM Model Info Report\n========================================\nFile: <MODEL_DIR>/model.litertlm\n\n[LLM Capabilities]\n  Supports Function Call: NO\n  Supports Thinking:      NO\n  Speculative Decoding:   NO\n  Max Vision Token Budget: -1\n  Min Runtime Version:    0.19.0\n  Vision Signature Selection: -1\n  Sampler Temp:           1.00\n  Sampler Top K:          64\n  Sampler Top P:          0.95\n  Max Context Tokens:     8192\n  Is Dynamic Context:     YES\n  Input Modalities:       Text\n  Text Backends:          CPU GPU\n  Text Default Backend:   CPU\n========================================",
+  "benchmarks": {
+    "cpu": [
+      {
+        "cmd": "litert-lm benchmark <MODEL_DIR>/model.litertlm --backend cpu -p 128 -d 16 --runs 1 --max-num-tokens 8192",
+        "returncode": 0,
+        "elapsed_sec": 122.99,
+        "vram": null,
+        "parsed": {
+          "prefill_tok_s": 23.14,
+          "decode_tok_s": 3.35,
+          "init_sec": 101.7805,
+          "ttft_sec": 5.8291,
+          "init_to_first_token_sec": 107.6748,
+          "peak_rss_kb": 17618552.0
+        },
+        "output_tail": "_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\n\tCommand being timed: \"litert-lm benchmark <MODEL_DIR>/model.litertlm --backend cpu -p 128 -d 16 --runs 1 --max-num-tokens 8192\"\n\tUser time (seconds): 181.95\n\tSystem time (seconds): 10.19\n\tPercent of CPU this job got: 156%\n\tElapsed (wall clock) time (h:mm:ss or m:ss): 2:02.99\n\tAverage shared text size (kbytes): 0\n\tAverage unshared data size (kbytes): 0\n\tAverage stack size (kbytes): 0\n\tAverage total size (kbytes): 0\n\tMaximum resident set size (kbytes): 17618552\n\tAverage resident set size (kbytes): 0\n\tMajor (requiring I/O) page faults: 284\n\tMinor (reclaiming a frame) page faults: 1704780\n\tVoluntary context switches: 44421\n\tInvoluntary context switches: 724\n\tSwaps: 0\n\tFile system inputs: 29160\n\tFile system outputs: 29176720\n\tSocket messages sent: 0\n\tSocket messages received: 0\n\tSignals delivered: 0\n\tPage size (bytes): 4096\n\tExit status: 0\n",
+        "label": "cold_p128_d16_r1"
+      },
+      {
+        "cmd": "litert-lm benchmark <MODEL_DIR>/model.litertlm --backend cpu -p 128 -d 256 --runs 3 --max-num-tokens 8192",
+        "returncode": 0,
+        "elapsed_sec": 388.8,
+        "vram": null,
+        "parsed": {
+          "prefill_tok_s": 22.99,
+          "decode_tok_s": 3.29,
+          "init_sec": 55.017,
+          "ttft_sec": 5.8703,
+          "init_to_first_token_sec": 60.9393,
+          "peak_rss_kb": 17630928.0
+        },
+        "output_tail": "OR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\n\tCommand being timed: \"litert-lm benchmark <MODEL_DIR>/model.litertlm --backend cpu -p 128 -d 256 --runs 3 --max-num-tokens 8192\"\n\tUser time (seconds): 1316.03\n\tSystem time (seconds): 8.45\n\tPercent of CPU this job got: 340%\n\tElapsed (wall clock) time (h:mm:ss or m:ss): 6:28.79\n\tAverage shared text size (kbytes): 0\n\tAverage unshared data size (kbytes): 0\n\tAverage stack size (kbytes): 0\n\tAverage total size (kbytes): 0\n\tMaximum resident set size (kbytes): 17630928\n\tAverage resident set size (kbytes): 0\n\tMajor (requiring I/O) page faults: 0\n\tMinor (reclaiming a frame) page faults: 1564122\n\tVoluntary context switches: 1194102\n\tInvoluntary context switches: 2470\n\tSwaps: 0\n\tFile system inputs: 0\n\tFile system outputs: 0\n\tSocket messages sent: 0\n\tSocket messages received: 0\n\tSignals delivered: 0\n\tPage size (bytes): 4096\n\tExit status: 0\n",
+        "label": "p128_d256_r3"
+      },
+      {
+        "cmd": "litert-lm benchmark <MODEL_DIR>/model.litertlm --backend cpu -p 1024 -d 256 --runs 3 --max-num-tokens 8192",
+        "returncode": 0,
+        "elapsed_sec": 562.45,
+        "vram": null,
+        "parsed": {
+          "prefill_tok_s": 22.55,
+          "decode_tok_s": 3.14,
+          "init_sec": 54.9856,
+          "ttft_sec": 45.7251,
+          "init_to_first_token_sec": 100.7864,
+          "peak_rss_kb": 17905252.0
+        },
+        "output_tail": "R: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\n\tCommand being timed: \"litert-lm benchmark <MODEL_DIR>/model.litertlm --backend cpu -p 1024 -d 256 --runs 3 --max-num-tokens 8192\"\n\tUser time (seconds): 2013.47\n\tSystem time (seconds): 9.29\n\tPercent of CPU this job got: 359%\n\tElapsed (wall clock) time (h:mm:ss or m:ss): 9:22.44\n\tAverage shared text size (kbytes): 0\n\tAverage unshared data size (kbytes): 0\n\tAverage stack size (kbytes): 0\n\tAverage total size (kbytes): 0\n\tMaximum resident set size (kbytes): 17905252\n\tAverage resident set size (kbytes): 0\n\tMajor (requiring I/O) page faults: 0\n\tMinor (reclaiming a frame) page faults: 2105136\n\tVoluntary context switches: 1165486\n\tInvoluntary context switches: 4189\n\tSwaps: 0\n\tFile system inputs: 0\n\tFile system outputs: 0\n\tSocket messages sent: 0\n\tSocket messages received: 0\n\tSignals delivered: 0\n\tPage size (bytes): 4096\n\tExit status: 0\n",
+        "label": "p1024_d256_r3"
+      },
+      {
+        "cmd": "litert-lm benchmark <MODEL_DIR>/model.litertlm --backend cpu -p 4096 -d 256 --runs 3 --max-num-tokens 8192",
+        "returncode": 0,
+        "elapsed_sec": 1247.38,
+        "vram": null,
+        "parsed": {
+          "prefill_tok_s": 20.85,
+          "decode_tok_s": 2.52,
+          "init_sec": 55.5889,
+          "ttft_sec": 196.8622,
+          "init_to_first_token_sec": 252.2305,
+          "peak_rss_kb": 17925888.0
+        },
+        "output_tail": " third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\nERROR: third_party/tensorflow/lite/delegates/ynnpack/utils.cc:559 allow_blockwise was not true.\n\tCommand being timed: \"litert-lm benchmark <MODEL_DIR>/model.litertlm --backend cpu -p 4096 -d 256 --runs 3 --max-num-tokens 8192\"\n\tUser time (seconds): 4714.28\n\tSystem time (seconds): 12.93\n\tPercent of CPU this job got: 378%\n\tElapsed (wall clock) time (h:mm:ss or m:ss): 20:47.37\n\tAverage shared text size (kbytes): 0\n\tAverage unshared data size (kbytes): 0\n\tAverage stack size (kbytes): 0\n\tAverage total size (kbytes): 0\n\tMaximum resident set size (kbytes): 17925888\n\tAverage resident set size (kbytes): 0\n\tMajor (requiring I/O) page faults: 0\n\tMinor (reclaiming a frame) page faults: 3767542\n\tVoluntary context switches: 1368789\n\tInvoluntary context switches: 9240\n\tSwaps: 0\n\tFile system inputs: 0\n\tFile system outputs: 0\n\tSocket messages sent: 0\n\tSocket messages received: 0\n\tSignals delivered: 0\n\tPage size (bytes): 4096\n\tExit status: 0\n",
+        "label": "p4096_d256_r3"
+      }
+    ]
+  }
+}
